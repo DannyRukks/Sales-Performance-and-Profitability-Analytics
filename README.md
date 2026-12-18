@@ -22,23 +22,25 @@ The dashboard addresses the following business requirements:
 
 ### 🏗️ Dashboard Structure
 The report consists of three interconnected analytical pages.
+
 1. Sales Performance Overview
 The Overview page provides management with a consolidated view of the organization's sales performance.
 ![Sales-Performance-and-Profitability-Analytics](O-Sales-Analytics/Images/1_Overview.jpg)
-Key Performance Indicators (KPIs):
+
+### Key Performance Indicators (KPIs):
 - Net Revenue: $32.19M
 - Total Profit: $11.87M
 - Revenue Target: $31.66M
 - Target Attainment: 101.69%
-Key Visualizations:
+
+### Key Visualizations:
 - Revenue by Order Stage: Tracks revenue progression across Ordered, Confirmed, Shipped, and Delivered stages.
 - Cost and Profit by Product Category: Compares financial performance across Apparel, Equipment, and Footwear.
 - Revenue and Profit by Country: Geographical analysis of business performance across international markets.
 - Regional Performance Matrix: Compares revenue, profit, and target attainment across geographical regions.
 - Category Performance Matrix: Provides a detailed breakdown of product performance, revenue, profit, and target achievement.
-Business Value:
 
-This page enables executives and sales managers to quickly assess overall business performance, identify underperforming regions, and determine whether revenue objectives are being achieved.
+
 2. Customer & Segment Analysis
 
 
