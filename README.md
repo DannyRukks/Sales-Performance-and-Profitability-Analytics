@@ -21,9 +21,9 @@ The dashboard addresses the following business requirements:
 - Provide transaction-level visibility for detailed business investigation.
 
 ### 🏗️ Dashboard Structure
-The report consists of three interconnected analytical pages.
+The report consists of four interconnected analytical pages.
 
-1. Sales Performance Overview
+### Sales Performance Overview
 The Overview page provides management with a consolidated view of the organization's sales performance.
 ![Sales-Performance-and-Profitability-Analytics](O-Sales-Analytics/Images/1_Overview.jpg)
 
@@ -40,38 +40,38 @@ The Overview page provides management with a consolidated view of the organizati
 - Regional Performance Matrix: Compares revenue, profit, and target attainment across geographical regions.
 - Category Performance Matrix: Provides a detailed breakdown of product performance, revenue, profit, and target achievement.
 
-
-2. Customer & Segment Analysis
-
-
+### Customer & Segment Analysis
 The Segment page focuses on understanding revenue generation across industries and identifying the customers contributing most significantly to business performance.
+![Sales-Performance-and-Profitability-Analytics](O-Sales-Analytics/Images/2_Segment.jpg)
 
-Key Performance Indicators:
+### Key Performance Indicators:
 - Net Revenue: $32.19M
 - Total Profit: $11.87M
 - Profit Margin: 36.87%
 - Average Order Value: $6,423
-Key Visualizations:
+
+### Key Visualizations:
 - Sales by Industry: Evaluates revenue, profit, profit margin, and average order value across different customer industries.
 - Top Accounts Analysis: Identifies key customers based on revenue and profit contributions.
 - Monthly Revenue Trend: Tracks monthly revenue movements to identify seasonal patterns and changes in sales performance.
-Business Value:
+- This page helps management understand which industries generate the highest revenue and profit, identify strategically important
+  customer accounts, and evaluate monthly sales performance. 
 
-This page helps management understand which industries generate the highest revenue and profit, identify strategically important customer accounts, and evaluate monthly sales performance.
-
-It also provides insights that can support customer retention initiatives, account management strategies, and targeted sales campaigns.
-3. Profitability Analysis
-
-
+### Profitability Analysis
 The Profitability page provides a deeper understanding of the organization's cost structure, product profitability, and discount strategies.
+![Sales-Performance-and-Profitability-Analytics](O-Sales-Analytics/Images/3_Profitability.jpg)
 
-Key Performance Indicators:
+### Key Performance Indicators:
 - Order Count: 5,600
 - Total Cost: $20.32M
 - Average Delivery Days: 7.10
 - Total Profit: $11.87M
-Key Visualizations:
+
+### Key Visualizations:
 - Total Cost by Product Category and Territory: Compares product costs across geographical territories.
 - Profit Margin by Category: Evaluates the profitability of Apparel, Equipment, and Footwear.
 - Average Discount by Region: Analyzes discount percentages across geographical markets.
-- Detailed Transaction Analysis: Provides granular visibility into regional sales, sales representatives, customers, segments, products, discounts, and net revenue.
+- Detailed Transaction Analysis: Provides granular visibility into regional sales, sales representatives, customers, segments, products,
+  discounts, and net revenue.
+
+
