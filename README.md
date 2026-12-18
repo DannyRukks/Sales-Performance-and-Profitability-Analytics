@@ -20,6 +20,12 @@ The dashboard addresses the following business requirements:
 - Evaluate product category profitability and regional discount strategies.
 - Provide transaction-level visibility for detailed business investigation.
 
+### Tools & Technologies
+- Microsoft Power BI: Dashboard development, data visualization, and business intelligence reporting.
+- Power Query: Data extraction, transformation, and preparation.
+- DAX (Data Analysis Expressions): Development of business metrics, calculated measures, and performance indicators.
+- Data Modeling: Structuring business data to support analytical reporting and interactive analysis.
+
 ### 🏗️ Dashboard Structure
 The report consists of four interconnected analytical pages.
 
@@ -88,7 +94,18 @@ This dashboard provides an in-depth analysis of sales trends, profitability move
 - Total Cost by Month: Monitors monthly cost variations and identifies periods of increased operational expenditure.
 - Profit by Date: Examines daily profit movements to understand profitability patterns and fluctuations over time.
 
+### Key Insights:
+1. Revenue Target Achievement: The business achieved 101.69% of its revenue target, exceeding the established target.
+2. Product Category Profitability: Equipment recorded the highest profit margin at 42.79%, followed by Apparel at 38.37% and Footwear at 27.40%.
+3. Regional Discount Analysis: Latin America recorded the highest average discount at 14.31%, while North America recorded the lowest at 9.97%.
+4. Product Category Performance: Apparel generated the highest net revenue of approximately $12.81M, followed by Equipment at $10.67M and Footwear at $8.71M.
+5. Industry Performance: The industry analysis highlights differences in revenue generation, profitability, and average order value across customer segments.
+6. Customer Contribution: The Top Accounts analysis provides visibility into the customers generating significant revenue and profit contributions.
 
+### Project Conclusion
+O-Sales Analytics demonstrates how business data can be transformed into meaningful insights through effective data modeling, analytical calculations, and interactive visualization.
 
+The three-page reporting solution provides different levels of business intelligence, from executive-level performance monitoring to detailed customer and profitability analysis.
 
+The project reflects my practical approach to solving business problems through data analytics and developing reporting solutions that support informed decision-making.
 
