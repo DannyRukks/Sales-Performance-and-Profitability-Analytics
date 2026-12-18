@@ -24,7 +24,7 @@ The dashboard addresses the following business requirements:
 The report consists of three interconnected analytical pages.
 1. Sales Performance Overview
 The Overview page provides management with a consolidated view of the organization's sales performance.
-![Sales-Performance-and-Profitability-Analytics](O-Sales-Analytics/Images/1. Overview.jpg)
+![Sales-Performance-and-Profitability-Analytics](O-Sales-Analytics/Images/1_Overview.jpg)
 Key Performance Indicators (KPIs):
 - Net Revenue: $32.19M
 - Total Profit: $11.87M
